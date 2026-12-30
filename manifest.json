@@ -1,6 +1,6 @@
 {
-  "name": "OAV Chandrapur OPMS",
-  "short_name": "OAV OPMS",
+  "name": "OAV Chandrapur Leave Portal",
+  "short_name": "OAVCHA LEAVEPORT",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
