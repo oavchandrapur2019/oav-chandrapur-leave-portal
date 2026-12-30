@@ -1,0 +1,16 @@
+{
+  "name": "OAV Chandrapur OPMS",
+  "short_name": "OAV OPMS",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1a4d8c",
+  "theme_color": "#1a4d8c",
+  "icons": [
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
