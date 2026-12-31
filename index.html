@@ -7,20 +7,84 @@
   <link rel="manifest" href="manifest.json">
   <meta name="theme-color" content="#1a4d8c">
   <style>
-    html, body { margin: 0; padding: 0; height: 100%; display: flex; flex-direction: column; overflow: hidden; font-family: Arial, sans-serif; }
-    .top-bar { background: #1a4d8c; color: #fff; padding: 8px 14px; display: flex; justify-content: space-between; align-items: center; font-size: 13px; flex-shrink: 0; }
-    .mgr-btn { background: #fff; color: #1a4d8c; padding: 5px 11px; border-radius: 4px; text-decoration: none; font-weight: bold; font-size: 12px; }
-    iframe { border: none; width: 100%; flex: 1; }
+    body {
+      margin: 0;
+      padding: 20px;
+      min-height: 100vh;
+      box-sizing: border-box;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      background: #f0f4f8;
+      font-family: Arial, sans-serif;
+      text-align: center;
+    }
+    .card {
+      background: #ffffff;
+      padding: 32px 24px;
+      border-radius: 14px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+      max-width: 380px;
+      width: 100%;
+    }
+    .logo {
+      width: 96px;
+      height: 96px;
+      border-radius: 16px;
+      margin-bottom: 16px;
+      object-fit: contain;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 20px;
+      color: #1a4d8c;
+    }
+    p {
+      margin: 0 0 24px;
+      font-size: 14px;
+      color: #555;
+      line-height: 1.5;
+    }
+    .btn {
+      display: block;
+      width: 100%;
+      box-sizing: border-box;
+      padding: 14px 20px;
+      background: #1a4d8c;
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 16px;
+      font-weight: bold;
+      border-radius: 8px;
+      margin-bottom: 12px;
+    }
+    .btn-secondary {
+      display: block;
+      width: 100%;
+      box-sizing: border-box;
+      padding: 11px 16px;
+      background: #eef3f9;
+      color: #1a4d8c;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: bold;
+      border-radius: 8px;
+    }
   </style>
 </head>
 <body>
-  <div class="top-bar">
-    <span><strong>OAV Chandrapur Leave Portal</strong></span>
-    <a class="mgr-btn" href="https://script.google.com/macros/s/AKfycbyWcugZi82zGIR2mfBrEYOGfu8t5bpLVggoOr5zBTkqSepSCn6SprMV75GiR-AceK3cpg/exec" target="_blank" rel="noopener">
-      Principal / Manager Login ↗
+  <div class="card">
+    <img src="icon-512.png" alt="OAV Chandrapur Logo" class="logo">
+    <h1>OAV Chandrapur Leave Portal</h1>
+    <p>Official Leave &amp; Tour Management System<br>Odisha Adarsha Vidyalaya, Chandrapur</p>
+    <a class="btn" href="https://google.com">
+      Open Leave &amp; Tour Portal →
+    </a>
+    <a class="btn-secondary" href="https://google.com">
+      Principal / Alternate Account Login →
     </a>
   </div>
-  <iframe src="https://script.google.com/macros/s/AKfycbyWcugZi82zGIR2mfBrEYOGfu8t5bpLVggoOr5zBTkqSepSCn6SprMV75GiR-AceK3cpg/exec"></iframe>
   <script>
     if ('serviceWorker' in navigator) {
       navigator.serviceWorker.register('sw.js');
@@ -29,4 +93,4 @@
 </body>
 </html>
 
-
+   
